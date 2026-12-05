@@ -12,7 +12,7 @@ It runs on the [ElevenLabs Agents Platform](https://elevenlabs.io/docs/eleven-ag
 
 ## Demo
 
-[![The assistant on a call about two parking tickets, with English subtitles](docs/demo.png)](docs/demo.mp4)
+https://github.com/user-attachments/assets/e4c34391-83a5-4c19-98b4-f3a121b7a433
 
 [Watch the call](docs/demo.mp4): the assistant phones about two parking tickets (1:53, Hebrew audio, English subtitles). The owner's last name and the ticket numbers are bleeped. The call was recorded with an earlier opening line; by default the assistant now also says it is an AI.
 
