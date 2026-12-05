@@ -1,0 +1,17 @@
+{
+  "name": "phone-errands-agent",
+  "version": "0.1.0",
+  "description": "An AI assistant that makes phone calls for you in Hebrew, on the ElevenLabs Agents Platform.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node call.mjs setup",
+    "call": "node call.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,17 @@
+# Secrets (never commit values)
+.env
+.env.*
+!.env.example
+
+# Call recordings and transcripts (contain personal data)
+recordings/
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.webm
+
+# Editor / OS
+node_modules/
+.DS_Store
+*~
